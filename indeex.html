@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunnyside Container</title>
+<style>
+  body {
+    background: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    width: 600px;
+    height: 900px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  }
+
+  /* --- top two photos with text overlay --- */
+  .top {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .photo {
+    flex: 1;
+    position: relative;
+    margin: 0;
+    padding: 0;
+  }
+  .photo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+  }
+  .overlay h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  .overlay p {
+    font-size: 12px;
+    line-height: 1.4;
+    max-width: 85%;
+  }
+
+  /* --- testimonials --- */
+  .testimonials {
+    text-align: center;
+    padding: 25px 10px;
+  }
+  .testimonials h3 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    color: #444;
+  }
+  .avatars {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+  }
+  .person img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  .person span {
+    font-size: 11px;
+    color: #555;
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  .person strong {
+    font-size: 12px;
+    margin-bottom: 2px;
+  }
+
+  /* --- 3 images row --- */
+  .gallery {
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .gallery img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* --- footer --- */
+  footer {
+    background: #9fd6c9;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+  }
+  footer h3 {
+    margin: 5px 0;
+    color: #222;
+  }
+  footer .links {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+  }
+  footer .links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 13px;
+    padding: 20px;
+  }
+  footer .socials {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+  }
+  footer .socials img {
+    width: 20px;
+    height: 20px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="top">
+    <div class="photo">
+      <img src="/images/desktop/image-graphic-design.jpg" alt="">
+      <div class="overlay">
+        <h3>Graphic Design</h3>
+        <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="/images/desktop/image-photography.jpg" alt="">
+      <div class="overlay">
+        <h3>Photography</h3>
+        <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="testimonials">
+    <h3>Client Testimonials</h3>
+    <div class="avatars">
+      <div class="person">
+        <img src="/images/image-emily.jpg" alt="">
+        <span>We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</span>
+        <strong>Emily R.</strong>
+        <span>Marketing Director</span>
+      </div>
+
+      <div class="person">
+        <img src="/images/image-thomas.jpg" alt="">
+        <span>Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</span>
+        <strong>Thomas S.</strong>
+        <span>Chief Operating Officer</span>
+      </div>
+
+      <div class="person">
+        <img src="/images/image-jennie.jpg" alt="">
+        <span>Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</span>
+        <strong>Jennie F.</strong>
+        <span>Business Owner</span>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="gallery">
+    <img src="/images/desktop/image-gallery-orange.jpg" alt="">
+    <img src="/images/desktop/image-gallery-cone.jpg" alt="">
+    <img src="/images/desktop/image-gallery-sugarcubes.jpg" alt="">
+  </div>
+
+  
+  <footer>
+    <h3>Sunnyside</h3>
+    <div class="links">
+      <a href="#">About</a>
+      <a href="#">Service</a>
+      <a href="#">Project</a>
+    </div>
+    <div class="socials">
+      <img src="/images/icon-instagram.svg" alt="Instagram">
+      <img src="/images/icon-pinterest.svg" alt="TikTok">
+      <img src="/images/icon-facebook.svg" alt="Facebook">
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
